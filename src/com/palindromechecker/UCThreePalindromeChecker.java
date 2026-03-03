@@ -14,10 +14,10 @@ public class UCThreePalindromeChecker {
 		String value;
 		System.out.println("Please enter a string for palindrome check");
 		value = sc.nextLine();
-		
 		String value02="";
-		for(char c:value.toCharArray()) {
-			value02=value02 + c;
+		for(int i = value.length()-1;i>=0;i--) {
+			value02 += value.charAt(i);
+
 		}
 		
 		System.out.println("Origin String : "+value);
